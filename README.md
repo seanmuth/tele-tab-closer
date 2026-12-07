@@ -1,4 +1,4 @@
-A small WebExtension that auto closes the teleport tab (https://teleport.astronomer.cloud/).
+A small WebExtension that auto closes the teleport tab (https://teleport.astronomer.cloud/) and the Silo login-complete tab (`http://localhost:18765/callback`).
 
 How to install unpacked extension in Chrome:
 
